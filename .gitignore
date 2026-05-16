@@ -1,0 +1,9 @@
+# Mengabaikan environment
+venv/
+__pycache__/
+
+# Mengabaikan dataset mentah yang ukurannya terlalu besar untuk GitHub
+data/raw/
+
+# Mengabaikan file sistem OS
+.DS_Store
